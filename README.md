@@ -1,4 +1,6 @@
 # CrowdRoute AI 🚌⚡
+Group project that our team inovex participated in hackathon.
+team head Jayakumar and and members Sridhar, Nithish kumar and Maithreyan.
 **Festival Crowd Prediction and Fixed-Fleet Bus Optimization**  
 **Hackathon:** SAKTHI HACKFEST'26 — Generative AI / Public Transit Domain  
 **Target Platform:** Windows 11 | AMD Ryzen 5 | Python 3.12 | FastAPI | React 18 | Vite 6 | TypeScript  
